@@ -1,5 +1,3 @@
-# Configuration
-
 ## Contents
 * [Preferences](#preferences)
 * [Email templates](#emailtemplates)

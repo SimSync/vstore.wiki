@@ -1,1 +1,1 @@
-# Statistics
+Shows some graphs

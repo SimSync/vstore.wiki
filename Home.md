@@ -2,6 +2,20 @@
 
 Vstore is a shopping cart plugin for the e107 2.x CMS.
 
+#### Features
+* [PayPal](https://www.paypal.com) (incl. CreditCard) payments (Needs a PayPal account for the API keys)
+* Additional payment gateways thru [Mollie](https://www.mollie.com/en/) like SOFORT banking, SEPA bank transfers, iDeal (Needs a Mollie account for the API keys, Only &euro; payments)
+* Refunding of payments (if supported by the installed payment gateways)
+* "Check Out" menu with shopping cart items
+* Item variations
+* Custom email templates
+* Flexible shipping cost calculation
+* Coupon codes
+* Tax
+* Statistics
+* Search for products
+
+
 
 ### Contents
 

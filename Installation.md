@@ -1,5 +1,3 @@
-# Installation
-
 ## Prerequisites
 Vstore **requires** the [e107 pdf](https://github.com/e107inc/pdf/archive/master.zip) plugin to be installed to generate the invoice pdf's!
 * After downloading the zip files from GitHub, unzip the file to a folder on your local computer. 

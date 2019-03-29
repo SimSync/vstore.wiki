@@ -25,10 +25,10 @@ Vstore is a shopping cart plugin for the e107 2.x CMS.
    * Email templates
    * Invoice settings
    * Gateways
-1. Categories
-1. Products
+1. [Categories](Categories)
+1. [Products](Products)
    * Product variations
-1. Coupons
-1. Sales
-1. Customers
-1. Statistics
+1. [Coupons](Coupons)
+1. [Sales](Sales)
+1. [Customers](Customers)
+1. [Statistics](Statistics)
